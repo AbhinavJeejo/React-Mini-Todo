@@ -1,0 +1,76 @@
+* {
+    font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.todo-container {
+    background: linear-gradient(135deg, #18181b, #111827);
+    width: 80vw;
+    margin: 5em auto;
+    border-radius: 10px;
+    padding: 15px;
+    color: white;
+    border: 2px solid yellow;
+}
+.header {
+    font-size: 2em;
+    text-align: center;
+}
+.header h3 {
+    color: #e5e7eb;
+}
+.input-container {
+    background: linear-gradient(135deg, #111827, #020617);
+    padding: 0.5em;
+    border-radius: 1em;
+    border: 1px solid rgb(239, 239, 58);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.input {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: black;
+    background-color: white;
+    border-radius: 1em;
+    padding: 0.5em;
+    margin: 1em;
+    width: 80%;
+}
+.add-btn {
+    border-radius: 5px;
+    font-size: 2em;
+    margin: 2px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #fef08a, #4ade80);
+    color: black;
+}
+.list-tasks {
+    text-align: center;
+    font-size: 1.25em;
+    font-weight: bold;
+    font-style: italic;
+    color: yellow;
+    background-color: black;
+    border: 1px solid yellow;
+    border-radius: 5px;
+    padding: 0.5em;
+    margin: 0.5em;
+}
+.delete-btn {
+    height: 23px;
+    border-radius: 5px;
+    margin: 0px 5px;
+    padding: 3px 5px;
+    border: none;
+    cursor: pointer;
+    color: black;
+    float: right;
+    background: linear-gradient(135deg, #eab308, #15803d);
+}
+button:hover {
+    background-color: rgb(102, 114, 76);
+}
+#checkbox {
+    float: left;
+}
